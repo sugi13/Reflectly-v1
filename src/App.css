@@ -1,0 +1,282 @@
+@font-face {
+  font-family: NeueMontreal-regular;
+  src: url("./fonts/NeueMontreal-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: NeueMontreal-medium;
+  font-weight: 600;
+  src: url("./fonts/NeueMontreal-Medium.otf") format("opentype");
+}
+
+@font-face {
+  font-family: NeueMontreal-bold;
+  font-weight: 900;
+  src: url("./fonts/NeueMontreal-Bold.otf") format("opentype");
+}
+
+/* color - #0E0906 */
+
+body {
+  font-family: NeueMontreal-regular;
+  margin: 0;
+  padding: 0;
+}
+
+.Home {
+  width: 100%;
+  height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+}
+.side_bar {
+  width: 15%;
+  height: 100vh;
+  overflow-y: auto;
+  background: #000000;
+}
+.Sidebar_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+.Sidebar_content p {
+  font-size: 22px;
+  font-family: NeueMontreal-medium;
+  color: #ffffff;
+}
+.Tag-header {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.Tag-header #header {
+  font-size: 1rem;
+  color: #9c9c9c;
+  font-family: NeueMontreal-medium;
+}
+.tag-list {
+  display: inherit;
+  flex-direction: column;
+  gap: 2px;
+}
+#Tag-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+  font-family: NeueMontreal-regular;
+  font-size: 0.9rem;
+  color: white;
+}
+
+/* modal */
+.Modal_form {
+  position: fixed;
+  top: -25px;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+.Modal_content {
+  background: white;
+  width: 400px;
+  height: auto;
+  padding: 25px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.Modal_content p {
+  font-size: 1.2rem;
+  color: #6366f1;
+  text-align: start;
+}
+.Modal_form_container {
+  display: inherit;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  gap: 30px;
+}
+input {
+  width: 350px;
+  padding: 8px;
+  font-family: NeueMontreal-regular;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  border: 0.4px solid #e5e7eb;
+}
+input:focus {
+  outline: none;
+}
+.note {
+  resize: none;
+  width: 350px;
+  height: auto;
+  padding: 8px;
+  font-family: NeueMontreal-regular;
+  border: 0.8px solid #e5e7eb;
+  line-height: 2rem;
+}
+.note:focus {
+  outline: none;
+}
+.action_btn {
+  display: inherit;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+}
+.cancel_btn {
+  width: 120px;
+  padding: 10px;
+  background: none;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  border: 0.4px solid #e5e5e5;
+}
+.save_btn {
+  width: 220px;
+  padding: 10px;
+  background: none;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  background: #6366f1;
+  border: none;
+  color: white;
+}
+/* entry list */
+.Entry_list {
+  width: 90%;
+  gap: 10px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.list_container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 25px;
+  border-right: 0.9px solid #cccccc;
+  height: 100vh;
+  overflow-y: auto;
+  background: #080808;
+  color:white;
+}
+
+.top_bar {
+  width: 100%;
+}
+
+.searchbar {
+  width: 100%;
+  padding: 10px;
+  font-family: NeueMontreal-regular;
+  border-radius: 5px;
+  font-size: 1rem;
+  background: #080808;
+  color:white;
+  border: .8px solid #323232;
+}
+.searchbar:focus {
+  outline: none;
+}
+.EntryList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+.Action_btn,
+.Action_btn p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  margin-top: -8px;
+}
+.List-container {
+  border-radius: 5px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 8px;
+  border: .8px solid #323232;
+}
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #cccccc;
+}
+#title {
+  font-size: 0.9rem;
+  font-family: NeueMontreal-medium;
+}
+#log {
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #549bce;
+}
+/* detail */
+#content {
+  width: 600px;
+  line-height: 2rem;
+}
+
+.Detail_div_content {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.detail_header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#Title {
+  font-size: 1.4rem;
+  font-family: NeueMontreal-bold;
+  color:#000000;
+}
+#tag, #calendar {
+  border: 0.9px solid #cccccc;
+  padding: 5px;
+  font-size: 0.9rem;
+  width: auto;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: auto;
+  gap: 5px;
+}
+.Detail_action_btn {
+  display: flex;
+  align-items: center;
+  gap:10px;
+}
+.date_tag{
+  display: flex;
+  align-items: center;
+  gap:10px;
+}
